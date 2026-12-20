@@ -5,7 +5,7 @@
 1. 在 [Releases](https://github.com/LRCZCM/LCML-release/releases/latest) 下载最新的 `LCML-<版本>.exe`。
 2. 新建一个空文件夹，把 exe 放进去，双击打开。
 
-LCML 支持 Windows 10 / 11（64 位），不需要提前装 Java。
+LCML 支持 Windows 10 / 11（64 位），不需要提前装 Java。界面需要微软的 WebView2 运行时：Windows 11 自带，Windows 10 一般也已安装；如果电脑上没有，启动器打开时会弹出提示，点「立即安装」就能自动装好（需要联网），也可以选「手动下载」去微软官网下载。自动安装失败时，请检查网络后重试，或改用手动下载。
 
 启动器的数据（设置、账号、日志等）都放在 exe 旁边的 `LCML` 文件夹里。整个文件夹拷到别的电脑，数据也跟着走。
 
