@@ -16,7 +16,7 @@
 - Modrinth 整合包（`.mrpack`）
 - CurseForge 整合包（`.zip`）
 - MCBBS 整合包（`.zip`）
-- MultiMC / Prism 实例
+- MultiMC / Prism 实例，例如 GTNH 2.9.3 的 Java 17-26 导入包，可直接导入并启动，包内自带的本地库文件会一并安装
 - 打包好的 `.minecraft` 游戏文件夹（`.zip`、`.7z`）
 
 暂不支持 `.rar` 压缩包，先解压再导入。用 Quilt 加载器的整合包也暂不支持。
