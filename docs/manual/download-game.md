@@ -2,6 +2,8 @@
 
 ## 新建实例
 
+每次启动后首次查看游戏版本清单时，启动器会联网获取最新列表。5 分钟内可以重复使用，超过 5 分钟再进入会刷新。联网失败时，如果本机有上次保存的清单，仍可查看。
+
 在“下载 → 游戏 → 新建实例”：
 
 ![新建实例](images/new-instance.webp)
@@ -23,13 +25,17 @@
 | Fabric | 轻量、更新快，新版本模组多 |
 | Quilt | 和 Fabric 类似，大部分 Fabric 模组也能用 |
 | Forge | 老牌加载器，支持很老的版本 |
+| Cleanroom | 仅限 1.12.2，默认显示测试版。单独选择，不能和 Forge 或 OptiFine 同装。0.5.0-alpha 起用 Java 25，更早版本用 Java 21 |
 | NeoForge | 从 Forge 分出来的，1.20.1 以后的新模组多用它 |
 | Legacy Fabric | 让 1.13 以前的老版本也能用 Fabric |
 | OptiFine | 提高帧数、支持光影；可以单独装，也能和 Forge 或 Fabric 一起装 |
 
+- 选 Cleanroom 时，默认打开“同时安装 Fugue 和 Scalar”。这两个模组是 Cleanroom 推荐的兼容补丁和 Scala 运行库。关闭后可以稍后手动安装，游戏启动时可能提示缺少它们。
 - 选 Fabric 或 Quilt 时，默认会顺带装上 Fabric API（或 QFAPI）。大多数模组都需要它，不需要的话可以取消勾选。
 - 勾选“显示测试版”可以看到加载器的测试版本。
-- 手里有 Forge、NeoForge 或 OptiFine 的安装包，可以选“使用本地安装器”直接装。
+- 手里有 Forge、NeoForge、Cleanroom 或 OptiFine 的安装包，可以选“使用本地安装器”直接装。
+
+启动 Cleanroom 实例时，LCML 会检查核心文件和启动所需的 FMLTweaker 类。文件缺失或损坏时，优先从本地同版本安装器恢复，必要时联网重新下载安装器。如果仍然提示无法加载 FMLTweaker，请检查自定义启动参数是否覆盖了类路径，或重新安装同版本 Cleanroom，无需另装 Forge。
 
 ## 下载任务
 
